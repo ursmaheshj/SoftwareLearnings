@@ -1,0 +1,9 @@
+id,name,category,price,description,warranty_months
+P001,Wireless Mouse,Peripherals,19.99,Ergonomic 2.4GHz mouse with adjustable DPI up to 4000,12
+P002,Mechanical Keyboard,Peripherals,89.99,RGB backlit tenkeyless board with Cherry MX Brown switches,24
+P003,4K Monitor,Displays,349.99,27-inch IPS panel with 144Hz refresh and 1ms response time,36
+P004,USB-C Hub,Accessories,39.99,7-in-1 hub with HDMI 4K, 100W PD, SD card reader,12
+P005,Laptop Stand,Accessories,29.99,Aluminum adjustable stand fits 10-17 inch laptops,12
+P006,Noise Cancelling Headphones,Audio,299.99,Over-ear ANC with 30h battery and multipoint Bluetooth,18
+P007,Webcam 1080p,Peripherals,59.99,Auto-focus FHD camera with built-in mic and privacy shutter,12
+P008,SSD 1TB,Storage,109.99,NVMe M.2 2280 drive with 7000MB/s read speed,60   
