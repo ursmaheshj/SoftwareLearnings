@@ -22,7 +22,6 @@ LangChain is a framework for building LLM applications.
 It provides tools for document loading, embeddings and retrieval.
 """
 
-
 # Initialize semantic splitter
 splitter = SemanticChunker(
     embedding_model,

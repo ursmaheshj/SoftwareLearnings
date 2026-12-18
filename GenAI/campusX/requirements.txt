@@ -27,3 +27,9 @@ scikit-learn
 
 # UI 
 streamlit
+
+# vectorstore
+chromadb
+
+#retrievers
+wikipedia
