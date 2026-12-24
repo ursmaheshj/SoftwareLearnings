@@ -33,3 +33,6 @@ chromadb
 
 #retrievers
 wikipedia
+
+#duckduckgo search
+ddgs 
