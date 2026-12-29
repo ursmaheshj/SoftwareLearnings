@@ -36,3 +36,6 @@ wikipedia
 
 #duckduckgo search
 ddgs 
+
+#PrebuiltPrompts Designs for agent
+langsmith
